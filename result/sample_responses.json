@@ -1,0 +1,97 @@
+{
+  "signup_success_201": {
+    "message": "User registered successfully",
+    "user": {
+      "id": "67a1b2c3d4e5f60718293a01",
+      "username": "student",
+      "email": "student@example.com",
+      "role": "user"
+    }
+  },
+  "signup_duplicate_409": {
+    "message": "An account with this email already exists."
+  },
+  "signup_role_escalation_403": {
+    "message": "Forbidden. You cannot assign yourself an admin role."
+  },
+  "login_success_200": {
+    "message": "Login successful",
+    "token": "<JWT_TOKEN>",
+    "user": {
+      "id": "67a1b2c3d4e5f60718293a01",
+      "username": "student",
+      "email": "student@example.com",
+      "role": "user"
+    }
+  },
+  "login_invalid_401": {
+    "message": "Invalid email or password."
+  },
+  "missing_token_401": {
+    "message": "Access denied. No token provided."
+  },
+  "create_note_201": {
+    "message": "Note created successfully",
+    "note": {
+      "id": "67a1b300d4e5f60718293b10",
+      "title": "My First Note",
+      "content": "This is my first note of web development.",
+      "owner": "67a1b2c3d4e5f60718293a01",
+      "createdAt": "2026-12-13T04:10:00.000Z",
+      "updatedAt": "2026-12-13T04:10:00.000Z"
+    }
+  },
+  "get_all_notes_200": {
+    "count": 1,
+    "notes": [
+      {
+        "id": "67a1b300d4e5f60718293b10",
+        "title": "My First Note",
+        "content": "This is my first note of web development.",
+        "owner": "67a1b2c3d4e5f60718293a01",
+        "createdAt": "2026-12-13T04:10:00.000Z",
+        "updatedAt": "2026-12-13T04:10:00.000Z"
+      }
+    ]
+  },
+  "update_note_200": {
+    "message": "Note updated successfully",
+    "note": {
+      "id": "67a1b300d4e5f60718293b10",
+      "title": "Updated Note Title",
+      "content": "Updated note content saved in MongoDB.",
+      "owner": "67a1b2c3d4e5f60718293a01",
+      "createdAt": "2026-12-13T04:10:00.000Z",
+      "updatedAt": "2026-12-13T04:12:00.000Z"
+    }
+  },
+  "note_forbidden_403": {
+    "message": "Forbidden. You do not have access to this note."
+  },
+  "delete_note_200": {
+    "message": "Note deleted successfully"
+  },
+  "admin_dashboard_forbidden_403": {
+    "message": "Forbidden. You do not have permission to access this resource."
+  },
+  "admin_dashboard_200": {
+    "message": "Welcome to the Admin Dashboard",
+    "admin": {
+      "id": "67a1b400d4e5f60718293c22",
+      "username": "adminuser",
+      "email": "admin@example.com",
+      "role": "admin"
+    },
+    "stats": {
+      "totalUsers": 2,
+      "totalNotes": 1
+    }
+  },
+  "socket_receive_message": {
+    "username": "student",
+    "userId": "67a1b2c3d4e5f60718293a01",
+    "room": "general",
+    "message": "Hello everyone from Socket.IO!",
+    "timestamp": "2026-12-13T04:15:00.000Z"
+  }
+}

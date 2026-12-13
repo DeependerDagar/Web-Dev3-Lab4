@@ -1,0 +1,101 @@
+{
+  "signup_user": {
+    "method": "POST",
+    "url": "http://localhost:5000/api/auth/signup",
+    "headers": {
+      "Content-Type": "application/json"
+    },
+    "body": {
+      "username": "student",
+      "email": "student@example.com",
+      "password": "123456"
+    }
+  },
+  "signup_admin_escalation_attempt": {
+    "method": "POST",
+    "url": "http://localhost:5000/api/auth/signup",
+    "headers": {
+      "Content-Type": "application/json"
+    },
+    "body": {
+      "username": "hacker",
+      "email": "hacker@example.com",
+      "password": "123456",
+      "role": "admin"
+    }
+  },
+  "login_user": {
+    "method": "POST",
+    "url": "http://localhost:5000/api/auth/login",
+    "headers": {
+      "Content-Type": "application/json"
+    },
+    "body": {
+      "email": "student@example.com",
+      "password": "123456"
+    }
+  },
+  "create_note": {
+    "method": "POST",
+    "url": "http://localhost:5000/api/notes",
+    "headers": {
+      "Content-Type": "application/json",
+      "Authorization": "Bearer <JWT_TOKEN>"
+    },
+    "body": {
+      "title": "My First Note",
+      "content": "This is my first note of web development."
+    }
+  },
+  "get_all_notes": {
+    "method": "GET",
+    "url": "http://localhost:5000/api/notes",
+    "headers": {
+      "Authorization": "Bearer <JWT_TOKEN>"
+    }
+  },
+  "get_single_note": {
+    "method": "GET",
+    "url": "http://localhost:5000/api/notes/<NOTE_ID>",
+    "headers": {
+      "Authorization": "Bearer <JWT_TOKEN>"
+    }
+  },
+  "update_note": {
+    "method": "PUT",
+    "url": "http://localhost:5000/api/notes/<NOTE_ID>",
+    "headers": {
+      "Content-Type": "application/json",
+      "Authorization": "Bearer <JWT_TOKEN>"
+    },
+    "body": {
+      "title": "Updated Note Title",
+      "content": "Updated note content saved in MongoDB."
+    }
+  },
+  "delete_note": {
+    "method": "DELETE",
+    "url": "http://localhost:5000/api/notes/<NOTE_ID>",
+    "headers": {
+      "Authorization": "Bearer <JWT_TOKEN>"
+    }
+  },
+  "admin_dashboard": {
+    "method": "GET",
+    "url": "http://localhost:5000/api/admin/dashboard",
+    "headers": {
+      "Authorization": "Bearer <ADMIN_JWT_TOKEN>"
+    }
+  },
+  "socket_join_room": {
+    "event": "joinRoom",
+    "payload": "general"
+  },
+  "socket_send_message": {
+    "event": "sendMessage",
+    "payload": {
+      "room": "general",
+      "message": "Hello everyone from Socket.IO!"
+    }
+  }
+}
