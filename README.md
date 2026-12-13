@@ -15,7 +15,6 @@ A beginner-friendly Node.js backend implementing:
 - Authenticated real-time room chat with Socket.IO
 - Decoupled console activity logging with Node.js `EventEmitter`
 
----
 ## 2. Project Structure
 
 Lab4_Secure_Connect_Communication_Platform/
@@ -46,11 +45,6 @@ Lab4_Secure_Connect_Communication_Platform/
 ├── package.json
 ├── README.md
 └── server.js
-
----
-
-
-
 
 ## 3. Setup & Run (Windows VS Code Terminal)
 
